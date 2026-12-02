@@ -10,8 +10,8 @@ Among the most effective mechanisms in the specification are the **`CONFLICT_RES
 
 ## Repository Contents
 
-* `DPL_spec_en_v2.1_2026-10-31.txt` — Full DPL v2.1 language specification, syntax rules, block structures, and reference examples.
-* `LICENSE` — MIT License.
+* [DPL_spec_en_v2.1_2026-10-31.txt](DPL_spec_en_v2.1_2026-10-31.txt) — Full DPL v2.1 language specification, syntax rules, block structures, and reference examples.
+* [MIT License](LICENSE).
 
 ---
 
@@ -128,9 +128,9 @@ CONFLICT: task is impossible. Reason: female names were removed in NAME_STEP2_FI
 
 ## Usage
 
-1. Read `DPL_spec_en_v2.1_2026-10-31.txt` for complete syntax rules and block definitions.
+1. Read [DPL_spec_en_v2.1_2026-10-31.txt](DPL_spec_en_v2.1_2026-10-31.txt) for complete syntax rules and block definitions.
 2. Structure your system prompt starting with `BOOT:`, followed by `TASK:`, rule blocks, and ending with `BEGIN_PROCESSING:`.
-3. Pass the DPL program as the system prompt to a reasoning-capable LLM (tested with Qwen and Gemma model families).
+3. Pass the DPL program as the system prompt to a reasoning-capable LLM (tested with Qwen, Gemma and GptOSS model families).
 
 ---
 
